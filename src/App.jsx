@@ -86,7 +86,7 @@ function MainShopSystem({ showAdmin }) {
   const now = new Date();
   const currentMonthName = now.toLocaleString('th-TH', { month: 'long', year: 'numeric' });
 
-  const categories = ["Singfiv 20k", "Marbo9000", "Marbo 10k", "Relx Ace 35k", "Relx go smash 12k","JOIWAY F4 20K 2 รสใน 1 แท่ง", "Relx novo 14k", "Relx Spartar 20k", "Relx Creator 20k","Vplus 16k", "Relx Creator clear 18k", "Infy 20k", "M switch 15k", "Marbo 25k", "Esko bar 20k", "Lambo 12k"];
+  const categories = ["Marbo9000", "Marbo 10k", "Relx Ace 35k","Relx Diva 30k","Relx go smash 12k","JOIWAY F4 20K 2 รสใน 1 แท่ง", "Relx novo 14k", "Relx Spartar 20k", "Relx Creator 20k","Vplus 16k", "Relx Creator clear 18k", "Infy 20k", "M switch 15k", "Marbo 25k", "Esko bar 20k", "Lambo 12k"];
 
   useEffect(() => { 
     fetchData(); 
@@ -453,7 +453,7 @@ function MainShopSystem({ showAdmin }) {
           <button 
             onClick={() => setShowPointModal(true)}
             className="bg-emerald-600 text-white px-4 py-2 rounded-lg font-bold shadow hover:bg-emerald-700 flex items-center gap-2"
-          >
+          
             ⭐ เช็คแต้มสะสมสมาชิก
           </button>
         </div>
