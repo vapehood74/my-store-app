@@ -453,7 +453,7 @@ function MainShopSystem({ showAdmin }) {
           <button 
             onClick={() => setShowPointModal(true)}
             className="bg-emerald-600 text-white px-4 py-2 rounded-lg font-bold shadow hover:bg-emerald-700 flex items-center gap-2"
-          
+          >
             ⭐ เช็คแต้มสะสมสมาชิก
           </button>
         </div>
