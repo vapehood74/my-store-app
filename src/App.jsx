@@ -83,7 +83,7 @@ function MainShopSystem({ showAdmin }) {
   const now = new Date();
   const currentMonthName = now.toLocaleString('th-TH', { month: 'long', year: 'numeric' });
 
-  const categories = ["Marbo9000", "Marbo 10k", "Relx go smash 12k", "Relx novo 14k", "Relx Spartar 20k", "Relx Creator 20k",  "Relx Creator clear 18k", "Infy 20k", "M switch 15k", "Esko bar 20k",];
+  const categories = ["Marbo9000", "Marbo 10k" ,"RELX Lumi 18k ","RELX DIVA 30K","RELX Ace 35k", "Relx go smash 12k", "Relx novo 14k", "Relx Spartar 20k", "Relx Creator 20k",  "Relx Creator clear 18k", "Infy 20k", "M switch 15k", "Esko bar 20k",];
 
   useEffect(() => {
     fetchData();
